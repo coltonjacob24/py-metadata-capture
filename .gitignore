@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# Local configuration and credentials
+.env
+config/config.yaml
+
+# Packet captures
+*.pcap
+*.pcapng
+!tests/fixtures/*.pcap
+!tests/fixtures/*.pcapng
+
+# Benchmark artifacts
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+*.log
+
+# Air-gapped dependency bundles
+deployment/airgap/wheels/
+deployment/airgap/rpms/
+
+# IDE configuration
+.vscode/
+.idea/
